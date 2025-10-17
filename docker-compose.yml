@@ -1,0 +1,10 @@
+version: '3.2'
+services:
+  db:
+    image: postgres:18.0
+    restart: always
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=1234
+    ports:
+      - '5432:5432'
